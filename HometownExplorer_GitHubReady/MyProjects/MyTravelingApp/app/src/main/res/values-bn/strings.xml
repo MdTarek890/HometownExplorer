@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">হোমটাউন এক্সপ্লোরার</string>
+    <string name="title_home">হোম</string>
+    <string name="title_explore">এক্সপ্লোর</string>
+    <string name="title_favorites">প্রিয়</string>
+    <string name="title_category">বিভাগ</string>
+    <string name="title_details">বিস্তারিত</string>
+    
+    <!-- Category names -->
+    <string name="category_foods">সেরা খাবার</string>
+    <string name="category_places">সেরা স্থান</string>
+    <string name="category_media">চলচ্চিত্র ও সঙ্গীত</string>
+    <string name="category_celebrities">সেলিব্রেটি</string>
+    <string name="category_sports">খেলাধুলা</string>
+    
+    <!-- Action strings -->
+    <string name="action_search">অনুসন্ধান</string>
+    <string name="action_favorite">প্রিয়</string>
+    <string name="action_share">শেয়ার</string>
+    <string name="action_sort_az">সাজান A-Z</string>
+    <string name="action_sort_za">সাজান Z-A</string>
+    
+    <!-- About screen -->
+    <string name="about_app_version">সংস্করণ 1.0</string>
+    <string name="about_app_description">এই তৈরি সংগ্রহের মাধ্যমে আমাদের শহরের সেরা স্থান, খাবার, আকর্ষণ ও সাংস্কৃতিক আইকনগুলি আবিষ্কার করুন।</string>
+    <string name="about_developer">ডেভেলপ করেছেন: স্থানীয় ডেভেলপার দল</string>
+    <string name="about_credits">কৃতিত্ব ও বৈশিষ্ট্য</string>
+    
+    <!-- Share text -->
+    <string name="share_text">%1$s আমাদের শহরে দেখুন! %2$s</string>
+</resources>
